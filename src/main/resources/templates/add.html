@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Add Employee</title>
+	<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+	<header class="page-header">
+		<h1>Add Employee</h1>
+		<nav class="nav-links">
+			<a class="btn-link" href="/">Back to Index</a>
+			<a class="btn-link" href="/update">Go to Update</a>
+		</nav>
+	</header>
+
+	<main class="main">
+		<section class="card">
+			<label class="field">
+				<span>Name</span>
+				<input id="addName" type="text" required />
+			</label>
+
+			<label class="field">
+				<span>Salary</span>
+				<input id="addSalary" type="number" min="0" step="0.01" required />
+			</label>
+
+			<div class="row">
+				<button type="button" id="btnAdd" class="btn">Add</button>
+			</div>
+
+			<div id="response" class="response"></div>
+		</section>
+	</main>
+
+	<script src="/add.js"></script>
+</body>
+</html>
+
